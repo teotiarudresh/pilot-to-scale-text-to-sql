@@ -1,0 +1,11 @@
+Reproducibility materials for the accepted AIxDKE 2027 concise paper:
+From Pilot to Scale: Reliability Gates and Cost Evidence for LLM-Assisted Enterprise Workflows
+Rudresh Teotia and Priyanka Gadia
+
+Includes frozen analytics run evidence, source snapshots, pilot-review sensitivity records, the criterion amendment, and a subsequent 30-execution SQL inspection review with clarifications.
+
+Run python3 reproduce.py and python3 reproduce_review.py to recompute saved-data findings without API calls.
+
+The original automated confirmation yields 71/120 reference matches and fails the declared gate. The qualified SQL review reports 26 positive judgments, three other negative judgments and one indeterminate case. This does not establish production reliability or a successful scaling recommendation.
+
+Large database snapshots and the full model-run environment are not included; upstream sources and frozen hashes are documented. Final proceedings metadata and DOI are pending. Third-party attribution is included; no blanket open-source license is granted for author-written code.

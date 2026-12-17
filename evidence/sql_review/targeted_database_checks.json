@@ -1,0 +1,130 @@
+{
+  "C18": {
+    "sql": "SELECT COUNT(DISTINCT e.ID) FROM Examination e JOIN Patient p ON p.ID=e.ID WHERE STRFTIME('%Y',e.`Examination Date`) BETWEEN '1990' AND '1993' AND (CAST(STRFTIME('%Y',e.`Examination Date`) AS INTEGER)-CAST(STRFTIME('%Y',p.Birthday) AS INTEGER)-(STRFTIME('%m-%d',e.`Examination Date`)<STRFTIME('%m-%d',p.Birthday)))<18",
+    "rows": [
+      [
+        1
+      ]
+    ]
+  },
+  "C19": {
+    "sql": "SELECT s.superhero_name,ha.attribute_value,a.attribute_name FROM superhero s JOIN publisher p ON p.id=s.publisher_id JOIN hero_attribute ha ON ha.hero_id=s.id JOIN attribute a ON a.id=ha.attribute_id WHERE p.publisher_name='Dark Horse Comics' AND LOWER(a.attribute_name)='durability' ORDER BY ha.attribute_value DESC",
+    "rows": [
+      [
+        "Dash",
+        95,
+        "Durability"
+      ],
+      [
+        "Jack-Jack",
+        70,
+        "Durability"
+      ],
+      [
+        "Angel",
+        60,
+        "Durability"
+      ],
+      [
+        "Alien",
+        45,
+        "Durability"
+      ],
+      [
+        "Buffy",
+        45,
+        "Durability"
+      ],
+      [
+        "Abe Sapien",
+        35,
+        "Durability"
+      ],
+      [
+        "Elastigirl",
+        35,
+        "Durability"
+      ],
+      [
+        "Mr Incredible",
+        35,
+        "Durability"
+      ],
+      [
+        "T-1000",
+        35,
+        "Durability"
+      ],
+      [
+        "Liz Sherman",
+        30,
+        "Durability"
+      ],
+      [
+        "T-X",
+        30,
+        "Durability"
+      ],
+      [
+        "Hellboy",
+        25,
+        "Durability"
+      ],
+      [
+        "Jason Voorhees",
+        25,
+        "Durability"
+      ],
+      [
+        "Predator",
+        25,
+        "Durability"
+      ],
+      [
+        "T-850",
+        25,
+        "Durability"
+      ],
+      [
+        "T-800",
+        20,
+        "Durability"
+      ],
+      [
+        "Violet Parr",
+        15,
+        "Durability"
+      ]
+    ]
+  },
+  "C24": {
+    "sql": "SELECT s.School,s.GSserved,f.`Low Grade`,f.`High Grade` FROM schools s JOIN frpm f ON f.CDSCode=s.CDSCode WHERE s.County='Los Angeles' AND s.GSserved='K-9'",
+    "rows": [
+      [
+        "White Oak Elementary",
+        "K-9",
+        "K",
+        "5"
+      ],
+      [
+        "The Accelerated",
+        "K-9",
+        "K",
+        "8"
+      ]
+    ]
+  },
+  "C29": {
+    "sql": "WITH v AS (SELECT c.circuitId,c.name,lt.time,lt.milliseconds FROM circuits c JOIN races r ON r.circuitId=c.circuitId JOIN lapTimes lt ON lt.raceId=r.raceId WHERE c.country='Italy'), m AS (SELECT circuitId,MIN(milliseconds) AS ms FROM v GROUP BY circuitId) SELECT DISTINCT v.name,v.time FROM v JOIN m ON m.circuitId=v.circuitId AND m.ms=v.milliseconds ORDER BY v.name",
+    "rows": [
+      [
+        "Autodromo Enzo e Dino Ferrari",
+        "1:20.411"
+      ],
+      [
+        "Autodromo Nazionale di Monza",
+        "1:21.046"
+      ]
+    ]
+  }
+}

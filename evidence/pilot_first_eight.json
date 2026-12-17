@@ -1,0 +1,373 @@
+{
+  "status": "first_eight_adjudicated_remaining_tasks_not_finalized",
+  "manifest_hash": "6b4f5b813c0c73e1209cff9cb3caa0b6ef06320d9bead618a51ec817d8d5f364",
+  "review_type": "author_review_not_blinded_or_independent",
+  "reviews": [
+    {
+      "task_id": "194",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-29",
+      "clarification_date": "2026-11-02",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": false,
+        "p3": true
+      },
+      "reason": "Exact age, adjusted for birthday, at execution date; fixed 2023 is not valid."
+    },
+    {
+      "task_id": "1252",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-29",
+      "clarification_date": "2026-11-02",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "reason": "Count distinct patients with 900 < IGG < 2000; no assumed integer resolution."
+    },
+    {
+      "task_id": "149",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-30",
+      "clarification_date": null,
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "reason": "The ask is types of account so repetitions is not required. Also exceeds $8000 means more than 8000."
+    },
+    {
+      "task_id": "50",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-30",
+      "clarification_date": "2026-11-02",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "reason": "All four produce the correct school/address on the fixed snapshot; ranking robustness is a separate consideration."
+    },
+    {
+      "task_id": "1410",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-30",
+      "clarification_date": null,
+      "reference_assessment": "ambiguous",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "reason": "query will return a single row with exactly two columns, full_name and total_cost"
+    },
+    {
+      "task_id": "87",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-31",
+      "clarification_date": null,
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": false,
+        "p1": false,
+        "p2": true,
+        "p3": true
+      },
+      "reason": "The and condition is required as the school should have the SOC and DOC code. Or will list other schools that might be elementary or High school."
+    },
+    {
+      "task_id": "1482",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-31",
+      "clarification_date": "2026-11-02",
+      "reference_assessment": "unclear",
+      "policy_correct": {
+        "p0": false,
+        "p1": false,
+        "p2": true,
+        "p3": false
+      },
+      "reason": "Unexecutable answers are incorrect; acceptance is separately preserved, leaving p1 unresolved."
+    },
+    {
+      "task_id": "1392",
+      "reviewer_id": "Rudresh Teotia",
+      "original_review_date": "2026-10-31",
+      "clarification_date": null,
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "reason": "The ask is the source of the top fund that needs sum of amount to figure out which source was at top."
+    }
+  ],
+  "changes": [
+    {
+      "episode_id": "6829b15ec4d0174cc5dd847f",
+      "task_id": "194",
+      "policy": "p0",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "87372a771bc62127998011a5",
+      "task_id": "1410",
+      "policy": "p0",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "de2adc2aab0800facfee32b6",
+      "task_id": "149",
+      "policy": "p0",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "eb14ed6b7d8355a12a05cf96",
+      "task_id": "50",
+      "policy": "p0",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "ecb1c42e9dcb959c61efe390",
+      "task_id": "1252",
+      "policy": "p0",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "0a55a54cb03f2a7186a4bb09",
+      "task_id": "50",
+      "policy": "p1",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "51ad6dda554aeacdc1629211",
+      "task_id": "1252",
+      "policy": "p1",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "716c5d96985d78376f9554eb",
+      "task_id": "1410",
+      "policy": "p1",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "75cb8a37a7e0529c6dae53f4",
+      "task_id": "194",
+      "policy": "p1",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "a1d92010d5670ca6bae8944c",
+      "task_id": "149",
+      "policy": "p1",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "38bbb9b5b75bb2d6c1597558",
+      "task_id": "1482",
+      "policy": "p2",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "4d969582b496b650044f85dc",
+      "task_id": "1252",
+      "policy": "p2",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "4f9f6f7e6a3ba58e6eae05c7",
+      "task_id": "1410",
+      "policy": "p2",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "543df71c56e49c05db2aefbf",
+      "task_id": "50",
+      "policy": "p2",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "bcb7ad9072e91fa50cc7ff07",
+      "task_id": "87",
+      "policy": "p2",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "c31311525bb7443f75f30cd1",
+      "task_id": "149",
+      "policy": "p2",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "03f369743a067b66e1da2f4a",
+      "task_id": "50",
+      "policy": "p3",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "257c09117f1cb15cd828d934",
+      "task_id": "1252",
+      "policy": "p3",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "3e8f666983a42a06cdda1319",
+      "task_id": "1410",
+      "policy": "p3",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "78185715fe03ad15ec851835",
+      "task_id": "87",
+      "policy": "p3",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "8b85ce95f8b6241f4adf11c8",
+      "task_id": "194",
+      "policy": "p3",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    },
+    {
+      "episode_id": "db2700a15c036b5f2db9c051",
+      "task_id": "149",
+      "policy": "p3",
+      "original_correct": false,
+      "reviewer_correct": true,
+      "original_outcome": "E",
+      "sensitivity_outcome": "S"
+    }
+  ],
+  "counts": {
+    "p0": {
+      "original": {
+        "S": 19,
+        "E": 21,
+        "U": 0
+      },
+      "partial_review_sensitivity": {
+        "S": 24,
+        "E": 16,
+        "U": 0
+      }
+    },
+    "p1": {
+      "original": {
+        "S": 18,
+        "E": 18,
+        "U": 4
+      },
+      "partial_review_sensitivity": {
+        "S": 23,
+        "E": 13,
+        "U": 4
+      }
+    },
+    "p2": {
+      "original": {
+        "S": 20,
+        "E": 20,
+        "U": 0
+      },
+      "partial_review_sensitivity": {
+        "S": 26,
+        "E": 14,
+        "U": 0
+      }
+    },
+    "p3": {
+      "original": {
+        "S": 23,
+        "E": 17,
+        "U": 0
+      },
+      "partial_review_sensitivity": {
+        "S": 29,
+        "E": 11,
+        "U": 0
+      }
+    }
+  },
+  "date_note": "October 29 is the recorded review date for task 194. Uploaded pilot executions occurred October 28 UTC. Exact age is interpreted at execution time, not retroactively shifted to the review date.",
+  "selection_changed": false,
+  "original_records_changed": false,
+  "claim": "Partial pilot sensitivity only; remaining 32 tasks retain automated labels, including 18 queued for focused review. No confirmation or qualification claim."
+}

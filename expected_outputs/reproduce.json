@@ -1,0 +1,62 @@
+{
+  "verified_checksums": 1123,
+  "confirmation": {
+    "reference_matches": 71,
+    "reference_disagreements": 49,
+    "unresolved": 0,
+    "success_lower": 0.49820337837468887,
+    "error_upper": 0.5017966216253111,
+    "revised_automated_gate_passes": false
+  },
+  "total_api_charged_or_reserved_usd": 1.6063012,
+  "pilot": {
+    "p0": {
+      "original": {
+        "S": 19,
+        "E": 21,
+        "U": 0
+      },
+      "targeted_review_sensitivity": {
+        "S": 29,
+        "E": 11,
+        "U": 0
+      }
+    },
+    "p1": {
+      "original": {
+        "S": 18,
+        "E": 18,
+        "U": 4
+      },
+      "targeted_review_sensitivity": {
+        "S": 28,
+        "E": 8,
+        "U": 4
+      }
+    },
+    "p2": {
+      "original": {
+        "S": 20,
+        "E": 20,
+        "U": 0
+      },
+      "targeted_review_sensitivity": {
+        "S": 30,
+        "E": 10,
+        "U": 0
+      }
+    },
+    "p3": {
+      "original": {
+        "S": 23,
+        "E": 17,
+        "U": 0
+      },
+      "targeted_review_sensitivity": {
+        "S": 33,
+        "E": 7,
+        "U": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "review_count": 30,
+  "raw_correct": 26,
+  "raw_incorrect": 4,
+  "qualified_review": {
+    "positive": 26,
+    "other_negative": 3,
+    "indeterminate": 1
+  },
+  "automated_gate_changed": false,
+  "review_method": "SQL inspection only; subsequent local execution checks are separate"
+}

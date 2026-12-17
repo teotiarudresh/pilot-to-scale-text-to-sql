@@ -1,0 +1,27 @@
+{
+  "received_date": "2026-12-16",
+  "source": "User chat clarification; not a separately signed revised reviewer file",
+  "C10": {
+    "original_reviewer_correct": true,
+    "assessment": "Retain correct under the explicit evidence convention",
+    "reason": "The evidence defines Marvel minus DC. The positive result 163 therefore identifies Marvel implicitly. The publisher name is absent from the standalone output. C11 uses the opposite sign convention and includes the name.",
+    "presentation_limitation": "Interpretation requires the supplied formula; do not compare signs across cases without their conventions."
+  },
+  "C12": {
+    "original_reviewer_correct": false,
+    "user_stated_preference": "Per monthly record, with acknowledged uncertainty",
+    "assessment": "Indeterminate semantic interpretation; do not treat the original false label as settled",
+    "review_uncertainty": true,
+    "reason": "Evidence counts customers, but the proposed query counts monthly rows. Candidate sums across months without an explicit period. The question does not settle the customer-level time aggregation. A percentage near 100 does not establish an error.",
+    "recommended_analysis_label": null
+  },
+  "raw_labels_preserved": true,
+  "analysis_summary": {
+    "submitted_correct": 26,
+    "submitted_incorrect": 4,
+    "negative_judgments_with_unresolved_interpretation": 1,
+    "description": "26 positive judgments, 3 other negative judgments, and 1 indeterminate judgment after clarification. This is a qualified analysis of SQL review, not full semantic validation."
+  },
+  "workflow_unresolved_U": 0,
+  "note": "Review uncertainty does not change workflow acceptance or create a workflow abstention."
+}

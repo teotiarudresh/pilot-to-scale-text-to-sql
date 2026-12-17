@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact and the paper when final publication metadata becomes available."
+title: "From Pilot to Scale: Reliability Gates and Cost Evidence for LLM-Assisted Enterprise Workflows — Reproducibility Materials"
+authors:
+  - family-names: Teotia
+    given-names: Rudresh
+    orcid: "https://orcid.org/0009-0002-2410-0228"
+  - family-names: Gadia
+    given-names: Priyanka
+    orcid: "https://orcid.org/0009-0001-8408-121X"
+version: 1.0.0
+abstract: "Saved experimental evidence and analysis scripts for an AIxDKE 2027 concise paper. Publication DOI and proceedings metadata are pending."

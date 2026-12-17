@@ -1,0 +1,283 @@
+{
+  "seed": 20261209,
+  "sampling_unit": "confirmation execution",
+  "design": "simple random sample without replacement from the 120 recorded executions",
+  "sample_size": 30,
+  "archive_sha256": "77be770c99db417264ab8995a67c01444d30865638f9986ef4a6aaa8ccbdac6c",
+  "manifest_hash": "6b4f5b813c0c73e1209cff9cb3caa0b6ef06320d9bead618a51ec817d8d5f364",
+  "selected_draw_indices": [
+    3,
+    20,
+    23,
+    24,
+    29,
+    30,
+    31,
+    33,
+    35,
+    36,
+    42,
+    47,
+    53,
+    54,
+    69,
+    78,
+    81,
+    87,
+    90,
+    93,
+    94,
+    95,
+    98,
+    99,
+    101,
+    107,
+    110,
+    116,
+    117,
+    118
+  ],
+  "mapping": [
+    {
+      "review_id": "C01",
+      "episode_id": "428bbb653e402d9a40a20eef",
+      "draw_index": 3,
+      "task_id": "219",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C02",
+      "episode_id": "6cca19fd26f89d7a53ccebcf",
+      "draw_index": 20,
+      "task_id": "219",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C03",
+      "episode_id": "0738fc13c0c3f78401b144bd",
+      "draw_index": 23,
+      "task_id": "1521",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C04",
+      "episode_id": "e32c3d36b6018154bcfe5c44",
+      "draw_index": 24,
+      "task_id": "884",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C05",
+      "episode_id": "fccdfd7a629804a45ea0a3e9",
+      "draw_index": 29,
+      "task_id": "598",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C06",
+      "episode_id": "17b7408f86800f986511a6c0",
+      "draw_index": 30,
+      "task_id": "120",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C07",
+      "episode_id": "142681686a3be2aff9d1d66f",
+      "draw_index": 31,
+      "task_id": "532",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C08",
+      "episode_id": "5e8a832b4e5b7a234ee4964a",
+      "draw_index": 33,
+      "task_id": "240",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C09",
+      "episode_id": "aebe4def782773688f62a31e",
+      "draw_index": 35,
+      "task_id": "1247",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C10",
+      "episode_id": "bd943c57282ee7f75113902a",
+      "draw_index": 36,
+      "task_id": "744",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C11",
+      "episode_id": "51fb67ec8d32e98237d4b4aa",
+      "draw_index": 42,
+      "task_id": "829",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C12",
+      "episode_id": "4618cdd5f8bb38c7ba93b9a1",
+      "draw_index": 47,
+      "task_id": "1490",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C13",
+      "episode_id": "b72f37c05ce12f9edaa0c908",
+      "draw_index": 53,
+      "task_id": "1209",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C14",
+      "episode_id": "dc32d3e303f7f6a7509542d0",
+      "draw_index": 54,
+      "task_id": "775",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C15",
+      "episode_id": "21f0c416af5e812c1e9b7e75",
+      "draw_index": 69,
+      "task_id": "806",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C16",
+      "episode_id": "e92222d89fe5a6894387d030",
+      "draw_index": 78,
+      "task_id": "872",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C17",
+      "episode_id": "35a7e67094774b7e3eca74b9",
+      "draw_index": 81,
+      "task_id": "549",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C18",
+      "episode_id": "a1e5ce8b199f9db2368410e3",
+      "draw_index": 87,
+      "task_id": "1171",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C19",
+      "episode_id": "e9f1c9096ef5b77e008ab743",
+      "draw_index": 90,
+      "task_id": "769",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C20",
+      "episode_id": "1702a2543ca260a483e91378",
+      "draw_index": 93,
+      "task_id": "1409",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C21",
+      "episode_id": "49bccfca6b38ccbe014d2871",
+      "draw_index": 94,
+      "task_id": "1255",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C22",
+      "episode_id": "5212d225d0640363fa110b1e",
+      "draw_index": 95,
+      "task_id": "786",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C23",
+      "episode_id": "7529d0dd678c038d745d810a",
+      "draw_index": 98,
+      "task_id": "117",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C24",
+      "episode_id": "3b8c6cf376ec9495566ea2f4",
+      "draw_index": 99,
+      "task_id": "77",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C25",
+      "episode_id": "66c43365d1fd2c94dcffa88a",
+      "draw_index": 101,
+      "task_id": "895",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C26",
+      "episode_id": "41d0c2a6cb51d2b1439b93f6",
+      "draw_index": 107,
+      "task_id": "1331",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C27",
+      "episode_id": "5b3e62c559be94aa34b98fb8",
+      "draw_index": 110,
+      "task_id": "533",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C28",
+      "episode_id": "a2369be9acffe0a752990900",
+      "draw_index": 116,
+      "task_id": "1232",
+      "automated_correct": true,
+      "accepted": true
+    },
+    {
+      "review_id": "C29",
+      "episode_id": "d34f30d48bd3284312e48617",
+      "draw_index": 117,
+      "task_id": "1014",
+      "automated_correct": false,
+      "accepted": true
+    },
+    {
+      "review_id": "C30",
+      "episode_id": "065381573fb6db620421f85f",
+      "draw_index": 118,
+      "task_id": "549",
+      "automated_correct": true,
+      "accepted": true
+    }
+  ],
+  "selection_time": "2026-12-09; after original results were known, before independent review; seed fixed without outcome-based filtering"
+}

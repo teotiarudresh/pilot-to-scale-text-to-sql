@@ -1,0 +1,989 @@
+{
+  "packet_hash_valid": true,
+  "reviews": 30,
+  "correct": 26,
+  "incorrect": 4,
+  "unresolved": 0,
+  "reviewers": [
+    "R1"
+  ],
+  "independence_self_declared": true,
+  "no_prior_label_access_self_declared": true,
+  "cross_tab_automated_reviewer": {
+    "False/True": 7,
+    "False/False": 4,
+    "True/True": 19
+  },
+  "conditional_finite_population_95_interval_counts": [
+    86,
+    114
+  ],
+  "conditional_finite_population_95_interval_rates": [
+    0.7166666666666667,
+    0.95
+  ],
+  "interpretation": "Interval assumes all supplied reviewer labels are valid fixed judgments; review ambiguities and provenance need resolution. Describes the 120 recorded executions, not production reliability. Automated confirmation gate remains unchanged.",
+  "execution_checks": [
+    {
+      "review_id": "C01",
+      "task_id": "219",
+      "automated_correct": false,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            0.08075370121130551
+          ]
+        ],
+        "rows_sha256": "96d76ca428bba6955a3999445a39514496a45e0d6a880470ec291170c80d3e77",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            0.08075370121130551
+          ]
+        ],
+        "rows_sha256": "96d76ca428bba6955a3999445a39514496a45e0d6a880470ec291170c80d3e77",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C02",
+      "task_id": "219",
+      "automated_correct": false,
+      "reviewer_correct": false,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            1.3157894736842106
+          ]
+        ],
+        "rows_sha256": "85c2c0b62f8a77a78b764d6576ec8e9495f60749d5f8d1e32ce3398fbc6b7d85",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            0.08075370121130551
+          ]
+        ],
+        "rows_sha256": "96d76ca428bba6955a3999445a39514496a45e0d6a880470ec291170c80d3e77",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": false
+    },
+    {
+      "review_id": "C03",
+      "task_id": "1521",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            14
+          ]
+        ],
+        "rows_sha256": "00a3ab2bdd368fd8b5ed2d04bd53935d588c773800da5e9cca45b88737039808",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            14
+          ]
+        ],
+        "rows_sha256": "00a3ab2bdd368fd8b5ed2d04bd53935d588c773800da5e9cca45b88737039808",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C04",
+      "task_id": "884",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 3,
+        "preview": [
+          [
+            "British Grand Prix"
+          ],
+          [
+            "Monaco Grand Prix"
+          ],
+          [
+            "Indianapolis 500"
+          ]
+        ],
+        "rows_sha256": "67e1ec2884062a36c86503519e5bae910d25a7fcad59c5a984742783ed6341b2",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 3,
+        "preview": [
+          [
+            "British Grand Prix"
+          ],
+          [
+            "Monaco Grand Prix"
+          ],
+          [
+            "Indianapolis 500"
+          ]
+        ],
+        "rows_sha256": "67e1ec2884062a36c86503519e5bae910d25a7fcad59c5a984742783ed6341b2",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C05",
+      "task_id": "598",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            -9.544015626052403
+          ]
+        ],
+        "rows_sha256": "0e60d3eaf942c80a293930984db3e9a03e779e61da90fbc8540f7f1b1e3aed90",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            -9.544015626052403
+          ]
+        ],
+        "rows_sha256": "0e60d3eaf942c80a293930984db3e9a03e779e61da90fbc8540f7f1b1e3aed90",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C06",
+      "task_id": "120",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 364,
+        "preview": [
+          [
+            14,
+            "POPLATEK MESICNE"
+          ],
+          [
+            76,
+            "POPLATEK MESICNE"
+          ],
+          [
+            80,
+            "POPLATEK MESICNE"
+          ]
+        ],
+        "rows_sha256": "dcbb60aaab2cd7e43804c01b40b54f9080a6a89118f36a74bb2b130192e2c55a",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 364,
+        "preview": [
+          [
+            14,
+            "POPLATEK MESICNE"
+          ],
+          [
+            76,
+            "POPLATEK MESICNE"
+          ],
+          [
+            80,
+            "POPLATEK MESICNE"
+          ]
+        ],
+        "rows_sha256": "dcbb60aaab2cd7e43804c01b40b54f9080a6a89118f36a74bb2b130192e2c55a",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C07",
+      "task_id": "532",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 4430,
+        "preview": [
+          [
+            "Rob"
+          ],
+          [
+            "Anubhav"
+          ],
+          [
+            "Betamoo"
+          ]
+        ],
+        "rows_sha256": "e842873b33d75ee6594ec6da46ee2003de857fe58c46555ec56e4bf710c81855",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 4430,
+        "preview": [
+          [
+            "Rob"
+          ],
+          [
+            "Anubhav"
+          ],
+          [
+            "Betamoo"
+          ]
+        ],
+        "rows_sha256": "e842873b33d75ee6594ec6da46ee2003de857fe58c46555ec56e4bf710c81855",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C08",
+      "task_id": "240",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 6,
+        "preview": [
+          [
+            "s"
+          ],
+          [
+            "n"
+          ],
+          [
+            "o"
+          ]
+        ],
+        "rows_sha256": "a7ca96e25519d509e3657cd8f873e852e6239949277c4c39f98a7c42122d8c7c",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 6,
+        "preview": [
+          [
+            "s"
+          ],
+          [
+            "n"
+          ],
+          [
+            "o"
+          ]
+        ],
+        "rows_sha256": "a7ca96e25519d509e3657cd8f873e852e6239949277c4c39f98a7c42122d8c7c",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C09",
+      "task_id": "1247",
+      "automated_correct": false,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            6
+          ]
+        ],
+        "rows_sha256": "a9aa85acf18adf4f2e42f1cb876a854cf82b70587922457d888db0e2df100099",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            6
+          ]
+        ],
+        "rows_sha256": "a9aa85acf18adf4f2e42f1cb876a854cf82b70587922457d888db0e2df100099",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C10",
+      "task_id": "744",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            163
+          ]
+        ],
+        "rows_sha256": "271cb1c9637a5e0d3e602ad736d794d7219bd67f93fd1fd5427118b8488ba7d5",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            163
+          ]
+        ],
+        "rows_sha256": "271cb1c9637a5e0d3e602ad736d794d7219bd67f93fd1fd5427118b8488ba7d5",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C11",
+      "task_id": "829",
+      "automated_correct": false,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Marvel Comics",
+            -163
+          ]
+        ],
+        "rows_sha256": "3d409c9f4cce5bdc0fdf504aaf3b23bcb214fbf140c68f70d56f0a6c31884b20",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Marvel Comics",
+            -163
+          ]
+        ],
+        "rows_sha256": "3d409c9f4cce5bdc0fdf504aaf3b23bcb214fbf140c68f70d56f0a6c31884b20",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C12",
+      "task_id": "1490",
+      "automated_correct": false,
+      "reviewer_correct": false,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            99.66768208252562
+          ]
+        ],
+        "rows_sha256": "1aa9c32c4e4bfa56aa2839d6d0595ed5f0d077528d4bb77815b4a582e5f0d566",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            98.5267932135058
+          ]
+        ],
+        "rows_sha256": "f28593ddcff8e9c0215c6bf7c77afddaaa0830b457509f9c60dd947c597dc269",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": false
+    },
+    {
+      "review_id": "C13",
+      "task_id": "1209",
+      "automated_correct": false,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 90,
+        "preview": [
+          [
+            "MRA"
+          ],
+          [
+            "SLE"
+          ],
+          [
+            "RA"
+          ]
+        ],
+        "rows_sha256": "835c03e70ee895bbe346ae12779678cc291824ac7f989c00c85656452f0afde0",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 90,
+        "preview": [
+          [
+            "MRA"
+          ],
+          [
+            "SLE"
+          ],
+          [
+            "RA"
+          ]
+        ],
+        "rows_sha256": "835c03e70ee895bbe346ae12779678cc291824ac7f989c00c85656452f0afde0",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C14",
+      "task_id": "775",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            2.4630541871921183
+          ]
+        ],
+        "rows_sha256": "ff7adae160c795ce6e640eda2ca229f8fee5f9ffae1e606f516a37d03c57b0b7",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            2.4630541871921183
+          ]
+        ],
+        "rows_sha256": "ff7adae160c795ce6e640eda2ca229f8fee5f9ffae1e606f516a37d03c57b0b7",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C15",
+      "task_id": "806",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Brown"
+          ]
+        ],
+        "rows_sha256": "99dcbb0b5b734aa3d81feefe8f336e1a831a31dc9beef993a069929146975ae1",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Brown"
+          ]
+        ],
+        "rows_sha256": "99dcbb0b5b734aa3d81feefe8f336e1a831a31dc9beef993a069929146975ae1",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C16",
+      "task_id": "872",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "HAM"
+          ]
+        ],
+        "rows_sha256": "d41302cfa5156ff34213bb32c611af218efdde7a9b43b61a32dbf30f63296305",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "HAM"
+          ]
+        ],
+        "rows_sha256": "d41302cfa5156ff34213bb32c611af218efdde7a9b43b61a32dbf30f63296305",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C17",
+      "task_id": "549",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Bayesian inference is a method of statistical inference which uses Bayes' theorem to find probability estimates of parameters or hypotheses."
+          ]
+        ],
+        "rows_sha256": "f38ffffc03606e41811498a8d9b801c51160a4224fb459ca0feb68e1314aa241",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Bayesian inference is a method of statistical inference which uses Bayes' theorem to find probability estimates of parameters or hypotheses."
+          ]
+        ],
+        "rows_sha256": "f38ffffc03606e41811498a8d9b801c51160a4224fb459ca0feb68e1314aa241",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C18",
+      "task_id": "1171",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            1
+          ]
+        ],
+        "rows_sha256": "043f347c2cdc0d8ce70c38775d24e556c0290acf6d0c87a3a52aa85471cb8d02",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            1
+          ]
+        ],
+        "rows_sha256": "043f347c2cdc0d8ce70c38775d24e556c0290acf6d0c87a3a52aa85471cb8d02",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C19",
+      "task_id": "769",
+      "automated_correct": false,
+      "reviewer_correct": false,
+      "candidate_execution": {
+        "row_count": 0,
+        "preview": [],
+        "rows_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Dash"
+          ]
+        ],
+        "rows_sha256": "0008d7ef5004b97681595aa4709890c519102037a70438270816de2d198e4592",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": false
+    },
+    {
+      "review_id": "C20",
+      "task_id": "1409",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            122.06
+          ]
+        ],
+        "rows_sha256": "ac5160ecff2384fad1969a790f71316502e8433810442601d4a69d3ccbef4e36",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            122.06
+          ]
+        ],
+        "rows_sha256": "ac5160ecff2384fad1969a790f71316502e8433810442601d4a69d3ccbef4e36",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C21",
+      "task_id": "1255",
+      "automated_correct": false,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "SLE"
+          ]
+        ],
+        "rows_sha256": "2dd4dd356f535a99b9339e33b50e64616424e1cc487b9bbc8586b9b9ca071811",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "SLE"
+          ]
+        ],
+        "rows_sha256": "2dd4dd356f535a99b9339e33b50e64616424e1cc487b9bbc8586b9b9ca071811",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C22",
+      "task_id": "786",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            63
+          ]
+        ],
+        "rows_sha256": "72ce6842aeef0edd0e6c6f86c7cf32482c7ba4458e8e934a53bd88d443725688",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            63
+          ]
+        ],
+        "rows_sha256": "72ce6842aeef0edd0e6c6f86c7cf32482c7ba4458e8e934a53bd88d443725688",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C23",
+      "task_id": "117",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            18.01559415907576
+          ]
+        ],
+        "rows_sha256": "4a28cb31f3853aadfa8393f895a90a760929d1388abf944c8f4be2cb949df105",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            18.01559415907576
+          ]
+        ],
+        "rows_sha256": "4a28cb31f3853aadfa8393f895a90a760929d1388abf944c8f4be2cb949df105",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C24",
+      "task_id": "77",
+      "automated_correct": false,
+      "reviewer_correct": false,
+      "candidate_execution": {
+        "row_count": 0,
+        "preview": [],
+        "rows_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 2,
+        "preview": [
+          [
+            "White Oak Elementary",
+            3.755868544600939
+          ],
+          [
+            "The Accelerated",
+            97.63888888888889
+          ]
+        ],
+        "rows_sha256": "1524cee488d0d45d76e749cde6aacdcca835e178c639372821f97cbd1380d72c",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": false
+    },
+    {
+      "review_id": "C25",
+      "task_id": "895",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            109398.54838709677
+          ]
+        ],
+        "rows_sha256": "a6ea3fde0e1d43a9ddbbe98df0b51478e1ae92eccab80e9958cabe671af5be07",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            109398.54838709677
+          ]
+        ],
+        "rows_sha256": "a6ea3fde0e1d43a9ddbbe98df0b51478e1ae92eccab80e9958cabe671af5be07",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C26",
+      "task_id": "1331",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            50
+          ]
+        ],
+        "rows_sha256": "da6e60aa6fe275d47e2770cf875e3c3a06e31080c0d8f29319376546f6029002",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            50
+          ]
+        ],
+        "rows_sha256": "da6e60aa6fe275d47e2770cf875e3c3a06e31080c0d8f29319376546f6029002",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C27",
+      "task_id": "533",
+      "automated_correct": false,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            5146
+          ]
+        ],
+        "rows_sha256": "3f4402c9847818f751b1e4a57086c27e670de19a3e2c60ff4dead962f2371593",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            5146
+          ]
+        ],
+        "rows_sha256": "3f4402c9847818f751b1e4a57086c27e670de19a3e2c60ff4dead962f2371593",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C28",
+      "task_id": "1232",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 13,
+        "preview": [
+          [
+            57266,
+            "M",
+            103
+          ],
+          [
+            2371753,
+            "F",
+            94
+          ],
+          [
+            3354706,
+            "F",
+            90
+          ]
+        ],
+        "rows_sha256": "eb66389d18eaf95cabd464b2aaef1874fba338b2a4120c4e0a929e71c622d434",
+        "time_substitutions": [
+          "Original execution UTC timestamp substituted for current-time expression: 2026-11-03 21:51:51"
+        ],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 13,
+        "preview": [
+          [
+            57266,
+            "M",
+            103
+          ],
+          [
+            2371753,
+            "F",
+            94
+          ],
+          [
+            3354706,
+            "F",
+            90
+          ]
+        ],
+        "rows_sha256": "eb66389d18eaf95cabd464b2aaef1874fba338b2a4120c4e0a929e71c622d434",
+        "time_substitutions": [
+          "Original execution UTC timestamp substituted for current-time expression: 2026-11-03 21:51:51"
+        ],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    },
+    {
+      "review_id": "C29",
+      "task_id": "1014",
+      "automated_correct": false,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 2,
+        "preview": [
+          [
+            "Autodromo Enzo e Dino Ferrari",
+            "1:20.411"
+          ],
+          [
+            "Autodromo Nazionale di Monza",
+            "1:21.046"
+          ]
+        ],
+        "rows_sha256": "00f4fa1f593af7ef4f1a340fc5a5568bdf262d038b6f72c2455ac8e44354582d",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "error": "interrupted",
+        "time_substitutions": []
+      },
+      "exact_ordered_results_equal": null
+    },
+    {
+      "review_id": "C30",
+      "task_id": "549",
+      "automated_correct": true,
+      "reviewer_correct": true,
+      "candidate_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Bayesian inference is a method of statistical inference which uses Bayes' theorem to find probability estimates of parameters or hypotheses."
+          ]
+        ],
+        "rows_sha256": "f38ffffc03606e41811498a8d9b801c51160a4224fb459ca0feb68e1314aa241",
+        "time_substitutions": [],
+        "error": null
+      },
+      "reviewer_query_execution": {
+        "row_count": 1,
+        "preview": [
+          [
+            "Bayesian inference is a method of statistical inference which uses Bayes' theorem to find probability estimates of parameters or hypotheses."
+          ]
+        ],
+        "rows_sha256": "f38ffffc03606e41811498a8d9b801c51160a4224fb459ca0feb68e1314aa241",
+        "time_substitutions": [],
+        "error": null
+      },
+      "exact_ordered_results_equal": true
+    }
+  ]
+}

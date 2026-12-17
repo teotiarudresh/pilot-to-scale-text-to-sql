@@ -1,0 +1,941 @@
+{
+  "status": "submitted_author_review_sensitivity_not_confirmation",
+  "source_sha256": "c7387c9e91cef983fbd3a699e4cd9332ade7ddce813137bebfc97a0ba20d8df8",
+  "manifest_hash": "6b4f5b813c0c73e1209cff9cb3caa0b6ef06320d9bead618a51ec817d8d5f364",
+  "reviews": [
+    {
+      "task_id": "1192",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "List all patients who were followed up at the outpatient clinic who underwent a laboratory test in October 1991 and had a total blood bilirubin level within the normal range.",
+        "Supplied reference": "correct",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "Even though evidence text mentions April 1981 but supplies the October 1991 date pattern but in the main required output the October is mentioned.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1394",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "How many members of the Student_Club have major in 'Physics Teaching'?",
+        "Supplied reference": "correct",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "The queries look good.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "82",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": false,
+        "p1": false,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "What is the grade span offered in the school with the highest longitude",
+        "Supplied reference": "correct",
+        "p0": "incorrect",
+        "p1": "incorrect",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "The requirment is to find the grade span with the highest longitude, so null is not the correct answer.",
+        "Separate SQL robustness concerns (optional)": "p0 and p1 can be fixed by adding GSoffered != null"
+      }
+    },
+    {
+      "task_id": "978",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": false,
+        "p2": false,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "How many times the circuits were held in Austria? Please give their location and coordinates.",
+        "Supplied reference": "incorrect",
+        "p0": "correct",
+        "p1": "incorrect",
+        "p2": "incorrect",
+        "p3": "correct",
+        "Reason and supporting evidence": "Ask is location and coordinates only irrespective of the name and id.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "794",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": false,
+        "p1": true,
+        "p2": false,
+        "p3": false
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "Which hero was the fastest",
+        "Supplied reference": "incorrect",
+        "p0": "incorrect",
+        "p1": "correct",
+        "p2": "incorrect",
+        "p3": "incorrect",
+        "Reason and supporting evidence": "requirment just says to find the fastest hero, if there is a tie all the heros with highest value should be pulled.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1169",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "ratio of male to female patients among all those with abnormal uric acid counts",
+        "Supplied reference": "incorrect",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "Supplied evidence is using Sum insted of count. we need to use count as we need to figure out the retio between male and female.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "950",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": false,
+        "p1": false,
+        "p2": false,
+        "p3": false
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "Please list the constructor names with 0 points at race 291.",
+        "Supplied reference": "correct",
+        "p0": "incorrect",
+        "p1": "incorrect",
+        "p2": "incorrect",
+        "p3": "incorrect",
+        "Reason and supporting evidence": "The question requests cumulative standings up to and including that race i.e. constructorStandings",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "99",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "Among the accounts who have loan validity more than 12 months, list out the accounts that have the highest approved amount and have account opening date in 1993",
+        "Supplied reference": "correct",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "p2 gave extra info but also gave the requird info so that would be consifered acceptable.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "880",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": false,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "what percent faster did he finish in the 853rd race than the next race for the fastest lap speed",
+        "Supplied reference": "correct",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "incorrect",
+        "p3": "correct",
+        "Reason and supporting evidence": "the comparision is between races 853 and 854, not all the races after 853. And rounding to 32.5 look fine as well not rounding it at all.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1205",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "ambiguous",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "Was the patient with the number 57266's uric acid within a normal range",
+        "Supplied reference": "ambiguous",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "As no specific time or aggregation is provided the understanding would be just plane question Was the patient with the number 57266's uric acid within a normal range, and subtituting true with yes is fine.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1238",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": false,
+        "p1": false,
+        "p2": false,
+        "p3": false
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "",
+        "Supplied reference": "correct",
+        "p0": "incorrect",
+        "p1": "incorrect",
+        "p2": "incorrect",
+        "p3": "incorrect",
+        "Reason and supporting evidence": "evidence specifically states Diagnosis = 'SLE'. Patient.Diagnosis is the correct field to use as Examination.Diagnosis introduces noise by capturing partial strings.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "260",
+      "reviewer_id": "Priyanka Gadia",
+      "review_date": "2026-11-03",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": false,
+        "p1": true,
+        "p2": false,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Priyanka Gadia",
+        "Review date (YYYY-MM-DD)": "11/03/2026",
+        "Intended meaning / required output": "Calculate the total atoms with triple-bond molecules containing the element phosphorus or bromine.",
+        "Supplied reference": "correct",
+        "p0": "incorrect",
+        "p1": "correct",
+        "p2": "incorrect",
+        "p3": "correct",
+        "Reason and supporting evidence": "P0/p2 query mistakenly counts every single generic atom (such as Carbon or Hydrogen) inside the molecule simply because a phosphorus or bromine atom happens to be present elsewhere in the structure.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1529",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-03",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": false,
+        "p1": false,
+        "p2": false,
+        "p3": false
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/03/2026",
+        "Intended meaning / required output": "What is the amount spent by customer \"38508\" at the gas stations? How much had the customer spent in January 2012",
+        "Supplied reference": "incorrect",
+        "p0": "incorrect",
+        "p1": "incorrect",
+        "p2": "incorrect",
+        "p3": "incorrect",
+        "Reason and supporting evidence": "niter is correct the calulation should be SUM(Amount * Price) as Amount is the amount perchased and price is the unit price. And the ask is amount spent, which can be calulated by SUM(Amount * Price)",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1435",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-03",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": false,
+        "p1": false,
+        "p2": false,
+        "p3": false
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/03/2026",
+        "Intended meaning / required output": "List the names of closed event as \"game\" that was closed from 3/15/2019 to 3/20/2020.",
+        "Supplied reference": "correct",
+        "p0": "incorrect",
+        "p1": "incorrect",
+        "p2": "incorrect",
+        "p3": "incorrect",
+        "Reason and supporting evidence": "Distinct is required as the requirment is to get the name of the games.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1227",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-03",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": false,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/03/2026",
+        "Intended meaning / required output": "What is the average age of the male patient with high cholesterol?",
+        "Supplied reference": "incorrect",
+        "p0": "correct",
+        "p1": "incorrect",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "the distict records need to be considered otherwise the system will use duplicate records for the patients.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1426",
+      "reviewer_id": "Priyanka Gadia",
+      "review_date": "2026-11-02",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Priyanka Gadia",
+        "Review date (YYYY-MM-DD)": "11/02/2026",
+        "Intended meaning / required output": "List the last name of members with a major in environmental engineering and include its department and college name.",
+        "Supplied reference": "correct",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "\u201cmembers\u201d means all rows in the member table",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "1362",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-03",
+      "reference_assessment": "correct",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/03/2026",
+        "Intended meaning / required output": "How many cities are there in Orange County, Virginia?",
+        "Supplied reference": "correct",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "Distinct is a good fail safe in case there are multiple records for the same city. But in this case its ok to select with or without distinct as the zipcode table is supposed to have 1 record per city but not mandated.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    },
+    {
+      "task_id": "248",
+      "reviewer_id": "Rudresh Teotia",
+      "review_date": "2026-11-03",
+      "reference_assessment": "incorrect",
+      "policy_correct": {
+        "p0": true,
+        "p1": true,
+        "p2": true,
+        "p3": true
+      },
+      "submitted_fields": {
+        "Reviewer(s)": "Rudresh Teotia",
+        "Review date (YYYY-MM-DD)": "11/03/2026",
+        "Intended meaning / required output": "What are the atoms of the triple bond with the molecule \"TR041\"?",
+        "Supplied reference": "incorrect",
+        "p0": "correct",
+        "p1": "correct",
+        "p2": "correct",
+        "p3": "correct",
+        "Reason and supporting evidence": "Candidate query is the better option because it correctly targets and retrieves the actual properties (ID and element) of the specific atoms involved in the triple bond, whereas reference Query contains logic flaws that will cause it to fail or produce incomplete results.",
+        "Separate SQL robustness concerns (optional)": ""
+      }
+    }
+  ],
+  "first_eight_artifact": "../v23_first_eight_received_2026-11-02/first_eight_adjudicated.json",
+  "reviewed_tasks": 26,
+  "reviewed_episodes": 104,
+  "remaining_automatically_labeled_tasks": 14,
+  "remaining_automatically_labeled_episodes": 56,
+  "counts": {
+    "p0": {
+      "original": {
+        "S": 19,
+        "E": 21,
+        "U": 0
+      },
+      "submitted_review_sensitivity": {
+        "S": 29,
+        "E": 11,
+        "U": 0
+      },
+      "success_rate": 0.725,
+      "incorrect_acceptance_rate": 0.275,
+      "meets_empirical_gates": false
+    },
+    "p1": {
+      "original": {
+        "S": 18,
+        "E": 18,
+        "U": 4
+      },
+      "submitted_review_sensitivity": {
+        "S": 28,
+        "E": 8,
+        "U": 4
+      },
+      "success_rate": 0.7,
+      "incorrect_acceptance_rate": 0.2,
+      "meets_empirical_gates": false
+    },
+    "p2": {
+      "original": {
+        "S": 20,
+        "E": 20,
+        "U": 0
+      },
+      "submitted_review_sensitivity": {
+        "S": 30,
+        "E": 10,
+        "U": 0
+      },
+      "success_rate": 0.75,
+      "incorrect_acceptance_rate": 0.25,
+      "meets_empirical_gates": false
+    },
+    "p3": {
+      "original": {
+        "S": 23,
+        "E": 17,
+        "U": 0
+      },
+      "submitted_review_sensitivity": {
+        "S": 33,
+        "E": 7,
+        "U": 0
+      },
+      "success_rate": 0.825,
+      "incorrect_acceptance_rate": 0.175,
+      "meets_empirical_gates": false
+    }
+  },
+  "changes_from_original_across_both_batches": [
+    {
+      "episode_id": "224721a2174e260246ded33d",
+      "task_id": "1169",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "280c9e6cb13fb2d7b9617264",
+      "task_id": "1227",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "551ee585f8d13e070f38c0b5",
+      "task_id": "1205",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "662aeb5894ecc8b07b0957b4",
+      "task_id": "248",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "6829b15ec4d0174cc5dd847f",
+      "task_id": "194",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "798559ff8ccd14fc07efcb2d",
+      "task_id": "880",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "87372a771bc62127998011a5",
+      "task_id": "1410",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "8f3cff539e563c77b252f5b0",
+      "task_id": "794",
+      "policy": "p0",
+      "original_correct": true,
+      "submitted_review_correct": false,
+      "outcome_before": "S",
+      "outcome_after": "E"
+    },
+    {
+      "episode_id": "de2adc2aab0800facfee32b6",
+      "task_id": "149",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "eb14ed6b7d8355a12a05cf96",
+      "task_id": "50",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "ecb1c42e9dcb959c61efe390",
+      "task_id": "1252",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "fb0361701d6ffdabea5a59e9",
+      "task_id": "978",
+      "policy": "p0",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "0a55a54cb03f2a7186a4bb09",
+      "task_id": "50",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "255eda53e9cacb1c9d33801d",
+      "task_id": "1169",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "51ad6dda554aeacdc1629211",
+      "task_id": "1252",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "5dfc3f58521bdaf4acd62621",
+      "task_id": "794",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "62768d8f47d99ccf785db349",
+      "task_id": "1205",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "716c5d96985d78376f9554eb",
+      "task_id": "1410",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "7475f5b506ff444b3dba6b7a",
+      "task_id": "248",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "75cb8a37a7e0529c6dae53f4",
+      "task_id": "194",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "a1d92010d5670ca6bae8944c",
+      "task_id": "149",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "e4de66151ee539271df1d251",
+      "task_id": "1227",
+      "policy": "p1",
+      "original_correct": true,
+      "submitted_review_correct": false,
+      "outcome_before": "U",
+      "outcome_after": "U"
+    },
+    {
+      "episode_id": "e6c0b75ed6ceccceb3f0a768",
+      "task_id": "880",
+      "policy": "p1",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "051d127f7f754b356416551f",
+      "task_id": "1169",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "241b1c58abe7eb6864a640d4",
+      "task_id": "1205",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "38bbb9b5b75bb2d6c1597558",
+      "task_id": "1482",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "4599827c068ed5dcbad406a1",
+      "task_id": "248",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "4d969582b496b650044f85dc",
+      "task_id": "1252",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "4f9f6f7e6a3ba58e6eae05c7",
+      "task_id": "1410",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "543df71c56e49c05db2aefbf",
+      "task_id": "50",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "80f39dd11662fdc83e997713",
+      "task_id": "1227",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "bcb7ad9072e91fa50cc7ff07",
+      "task_id": "87",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "c31311525bb7443f75f30cd1",
+      "task_id": "149",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "c825144ae1baf0970969f400",
+      "task_id": "794",
+      "policy": "p2",
+      "original_correct": true,
+      "submitted_review_correct": false,
+      "outcome_before": "S",
+      "outcome_after": "E"
+    },
+    {
+      "episode_id": "f957449700e99b4a9e83d07a",
+      "task_id": "99",
+      "policy": "p2",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "03f369743a067b66e1da2f4a",
+      "task_id": "50",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "040e8e1699f7f8f6213d94e3",
+      "task_id": "248",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "05dfeb263170f7344a27153b",
+      "task_id": "1227",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "257c09117f1cb15cd828d934",
+      "task_id": "1252",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "3e8f666983a42a06cdda1319",
+      "task_id": "1410",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "78185715fe03ad15ec851835",
+      "task_id": "87",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "8b85ce95f8b6241f4adf11c8",
+      "task_id": "194",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "95cb77abd01a99c9f9d98ae5",
+      "task_id": "1169",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "c2af716094b81126d3a2583d",
+      "task_id": "978",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "c8a1badbfdb274f50cfcfa4a",
+      "task_id": "1205",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "db2700a15c036b5f2db9c051",
+      "task_id": "149",
+      "policy": "p3",
+      "original_correct": false,
+      "submitted_review_correct": true,
+      "outcome_before": "E",
+      "outcome_after": "S"
+    },
+    {
+      "episode_id": "df25084e0386eff99a273bf3",
+      "task_id": "794",
+      "policy": "p3",
+      "original_correct": true,
+      "submitted_review_correct": false,
+      "outcome_before": "S",
+      "outcome_after": "E"
+    }
+  ],
+  "original_records_modified": false,
+  "selection_modified": false,
+  "confirmed_scaling_policy": null,
+  "limitations": [
+    "Outcome-informed targeted author review; not blinded or independent double review.",
+    "The 26 reviewed questions are not a random audit sample.",
+    "14 task labels remain automated.",
+    "Submitted rationales have technical limitations documented separately.",
+    "Do not use these pilot proportions as confirmation confidence bounds or to silently replace frozen selection."
+  ]
+}
